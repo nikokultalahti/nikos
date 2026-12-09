@@ -10,6 +10,7 @@ modules:
         - zsh
         - zsh-autosuggestions
         - zsh-syntax-highlighting
+        - openssl3-libs # For VSCode Extension installation
     remove:
       packages:
         - firefox
