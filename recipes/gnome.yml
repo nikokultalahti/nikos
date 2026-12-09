@@ -49,7 +49,6 @@ modules:
       - "3193" # Blur my Shell
       - "615" # AppIndicator and KStatusNotifierItem Support
       - "2236" # Night Theme Switcher
-      - "6670" # Bluetooth Battery Meter
       - "517" # Caffeine
   # Uninstall default GNOME extensions that come with Silverblue
     uninstall:
