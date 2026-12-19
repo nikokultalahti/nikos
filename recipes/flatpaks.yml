@@ -20,3 +20,4 @@ configurations:
       - org.mozilla.firefox
       - io.gitlab.adhami3310.Impression
       - org.libreoffice.LibreOffice
+      - io.github.maniacx.BudsLink

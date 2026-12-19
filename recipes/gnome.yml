@@ -50,6 +50,7 @@ modules:
       - "615" # AppIndicator and KStatusNotifierItem Support
       - "2236" # Night Theme Switcher
       - "517" # Caffeine
+      - "6670" # Bluetooth Battery Meter
   # Uninstall default GNOME extensions that come with Silverblue
     uninstall:
       - "6" # Apps Menu
