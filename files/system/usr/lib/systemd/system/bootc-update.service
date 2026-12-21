@@ -2,8 +2,15 @@
 Description=Stage bootc update
 After=network-online.target
 Wants=network-online.target
+# The timer is Persistent=true: if the machine is asleep or offline when
+# midnight + randomized delay passes, the run fires right after resume,
+# where Wi-Fi may not be up yet. Retry instead of failing hard.
+StartLimitIntervalSec=1h
+StartLimitBurst=20
 
 [Service]
 Type=oneshot
 # Stages the new image; it is applied on the next reboot.
 ExecStart=/usr/bin/bootc upgrade
+Restart=on-failure
+RestartSec=60
